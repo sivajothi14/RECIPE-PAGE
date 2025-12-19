@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Recipe Page</title>
+    <link rel="icon" type="image/x-icon" href="icon.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="title-wrapper">
+    <img src="icon.png" alt="Logo" class="title-img">
+    <h1 class="title">JO's Recipe Collection</h1>
+</div>
+
+<h5 class="text-center">Discover delicious recipes for every occasion</h5>
+<p class="subtitle">Click on View Recipe to explore cooking steps</p>
+
+<div class="container">
+    <div class="row g-4">
+
+        <!-- Recipe 1 -->
+        <div class="col-md-4">
+            <div class="card recipe-card">
+                <img src="fish.jpg" class="card-img-top">
+                <div class="card-body">
+                    <h5>Fish Curry</h5>
+                    <button onclick="toggleRecipe(1)" class="btn btn-primary">View Recipe</button>
+                    <div class="recipe-details" id="recipe-1">
+                        <p><b>Ingredients:</b> Fresh fish pieces, onion, tomato, ginger-garlic paste, curry powder, tamarind, salt, oil, and curry leaves.</p>
+                        <p><b>Method:</b> Heat oil and sauté onions, ginger-garlic, and curry leaves until fragrant.
+
+Add tomatoes, spices, and tamarind; cook until the masala thickens.
+
+Gently add fish pieces and enough water for gravy.
+
+Simmer on low heat until fish is cooked and flavors blend well..</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recipe 2 -->
+        <div class="col-md-4">
+            <div class="card recipe-card">
+                <img src="paneer.jpg" class="card-img-top">
+                <div class="card-body">
+                    <h5>Paneer Butter Masala</h5>
+                    <button onclick="toggleRecipe(2)" class="btn btn-primary">View Recipe</button>
+                    <div class="recipe-details" id="recipe-2">
+                        <p><b>Ingredients:</b> Paneer cubes, butter, onion, tomato puree, cashew paste, ginger-garlic, cream, garam masala, chili powder, and salt.</p>
+                        <p><b>Method:</b> Sauté onions and ginger-garlic in butter until golden.
+
+Add tomato puree, cashew paste, and spices; cook till oil separates.
+
+Add paneer cubes and little water; simmer gently.
+
+Finish with cream and garnish before serving.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recipe 3 -->
+        <div class="col-md-4">
+            <div class="card recipe-card">
+                <img src="rice.jpg" class="card-img-top">
+                <div class="card-body">
+                    <h5>Veg Fried Rice</h5>
+                    <button onclick="toggleRecipe(3)" class="btn btn-primary">View Recipe</button>
+                    <div class="recipe-details" id="recipe-3">
+                        <p><b>Ingredients:</b>Cooked rice, mixed vegetables, spring onions, garlic, soy sauce, pepper, salt, and oil.</p>
+                        <p><b>Method:</b> Heat oil and sauté garlic and spring onions.
+
+Add vegetables and stir-fry on high flame.
+
+Add rice, soy sauce, salt, and pepper.
+
+Toss well and cook briefly without over-mixing..</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recipe 4 -->
+        <div class="col-md-4">
+            <div class="card recipe-card">
+                <img src="bryani.jpg" class="card-img-top">
+                <div class="card-body">
+                    <h5>Chicken Biryani</h5>
+                    <button onclick="toggleRecipe(4)" class="btn btn-primary">View Recipe</button>
+                    <div class="recipe-details" id="recipe-4">
+                        <p><b>Ingredients:</b> Chicken, basmati rice, onion, tomato, yogurt, ginger-garlic paste, biryani spices, mint, coriander, and oil.</p>
+                        <p><b>Method:</b> Marinate chicken with yogurt, spices, and herbs.
+
+Cook rice till 70% done and keep aside.
+
+Layer cooked chicken and rice in a pot.
+
+Dum cook on low flame until flavors blend.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recipe 5 -->
+        <div class="col-md-4">
+            <div class="card recipe-card">
+                <img src="cc.jpg" class="card-img-top">
+                <div class="card-body">
+                    <h5>Chettinad Chicken</h5>
+                    <button onclick="toggleRecipe(5)" class="btn btn-primary">View Recipe</button>
+                    <div class="recipe-details" id="recipe-5">
+                        <p><b>Ingredients:</b> Chicken, basmati rice, onion, tomato, yogurt, ginger-garlic paste, biryani spices, mint, coriander, and oil.</p>
+                        <p><b>Method:</b> Roast spices, cook chicken.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recipe 6 -->
+        <div class="col-md-4">
+            <div class="card recipe-card">
+                <img src="dd.webp" class="card-img-top">
+                <div class="card-body">
+                    <h5>Dragon Chicken</h5>
+                    <button onclick="toggleRecipe(6)" class="btn btn-primary">View Recipe</button>
+                    <div class="recipe-details" id="recipe-6">
+                        <p><b>Ingredients:</b> Chicken, sauces</p>
+                        <p><b>Method:</b> Fry chicken, toss with sauce.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
